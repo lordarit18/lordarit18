@@ -1,25 +1,28 @@
 #Code here
-#Function
-def analyse_string(s):
-    vowels=0
-    consonants=0
+#case 1-if the file is not present
+f=open('sample.txt', 'w')
+f.write('hello world')
+f.close()
+#Write multiple line strings
+f=open('sample1.txt','w')
+f.write('hello world')
+f.write('\nHow are you?')
+f.close()
 
-    for ch in s.lower():
-        if ch.isalpha():
-            if ch in "aeiou":
-                vowels+=1
-            else:
-                consonants+=1
-    cleaned=" ".join(ch.lower() for ch in s if ch.isalnum())
-                
-    if cleaned==cleaned[::-1]:
-        palindrome='Yes'
-    else:
-        palindrome='No'
+#case-2 if the file is already present
+f=open('sample.txt', 'w')
+f.write('SRK')
+f.close()
+#How exactly open() works?
 
-    return vowels, consonants, palindrome
-text=input('Enter a string:')
-v, c, p=analyse_string(text)
-print('Number of vowels=', v)
-print('Number of consonants=', c)
-print('Is the string palindrome?=', p)
+#Problem with w mode
+#introduction append mode
+f=open('/context/sample1.txt', 'a')
+f.write('\nI am fine')
+f.close
+
+#Write lines
+L=['hello world\n', 'How are you?\n', 'I am fine\n']
+f=open('conntext/temp/sample1.txt', 'a')
+f.writelines(L)
+f.close()
