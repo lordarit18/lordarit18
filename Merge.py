@@ -1,32 +1,15 @@
 #Code here
-n=int(input('Enter a number:'))
-if n>0:
-    print('Positive Number')
-
-    if n%2==0:
-        print('Even Number')
-
-        if n%4==0:
-            print('Divisible by 4')
+def is_even(num):
+    if type(num)==int:
+        if num%2==0:
+            return 'even'
         else:
-            print('not divisible by 4')
+            return 'odd'
     else:
-        print('Odd number')
+        return 'pagal hai kya?'
 
-        if n%3==0:
-            print('Divisible by 3')
-        else:
-            print('Not divisible by 3')
+    for i in range(1,11):
+        x=is_even(i)
+        print(x)
 
-elif n<0:
-    print('Negative Number')
-
-    if n%2==0:
-        print('Even Number')
-    else:
-        print('Odd number')
-
-else:
-    print('Zero')
-
-
+    print(type._doc_)
