@@ -1,23 +1,32 @@
 #Code here
-salary=float(input('Enter salary:'))
-experience=int(input('Enter years of experience:'))
-rating=float(input('Enter performance rating(1-5):'))
+n=int(input('Enter a number:'))
+if n>0:
+    print('Positive Number')
 
-if experience<2:
-    bonus=0
-else:
-    if experience<=5:
-        if rating>=4:
-            bonus=salary*0.10
+    if n%2==0:
+        print('Even Number')
+
+        if n%4==0:
+            print('Divisible by 4')
         else:
-            bonus=salary*0.05
+            print('not divisible by 4')
     else:
-        if rating>=4:
-            bonus=salary*0.15
-        elif rating>=3:
-            bonus=salary*0.10
+        print('Odd number')
+
+        if n%3==0:
+            print('Divisible by 3')
         else:
-            bonus=salary*0.05
-print('Bonus=', bonus)
-print('Total Salary=', salary+bonus)
+            print('Not divisible by 3')
+
+elif n<0:
+    print('Negative Number')
+
+    if n%2==0:
+        print('Even Number')
+    else:
+        print('Odd number')
+
+else:
+    print('Zero')
+
 
