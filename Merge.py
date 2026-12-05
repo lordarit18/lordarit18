@@ -1,23 +1,29 @@
 #Code here
-units=int(input('Enter electricity units:'))
+n=int(input('Enter a number:'))
 
-if units<=100:
-    bill=units*5
-elif units<=200:
-    bill=100*5+(units-100)*7
-elif units<=300:
-    bill=100*5+100*7+(units-200)*10
+if n>0:
+    print('Positive Number')
+
+    if n%2==0:
+        print('Even Number')
+
+        if n%4==0:
+            print('Divisible by 4')
+        else:
+            print('Not divisible by 4')
+    else:
+        print('Odd Number')
+
+        if n%3==0:
+            print('Divisible by 3')
+        else:
+            print('Not divisibl by 3')
+elif n<0:
+    print('Negatiev Number')
+
+    if n%2==0:
+        print('Even Negative Number')
+    else:
+        print('Odd negative number')
 else:
-    bill=100*5+100*7+100*10+(units-300)*15
-if bill>3000:
-    surcharge=bill*0.05
-    bill=bill+surcharge
-
-    senior=input('Are you a senior citien?(yes/no):')
-
-    if senior.lower()=='yes':
-        discount=bill*0.10
-        bill=bill-discount
-        print('Senior citizen bill applied')
-
-print('Final Bill=', bill)
+    print('Zero')
