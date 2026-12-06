@@ -1,10 +1,12 @@
 #Code here
-n1=int(input('Enter num 1:'))
-d1=int(input('Enter den 1:'))
-n2=int(input('Enter num 2:'))
-d2=int(input('Enter den 2:'))
+def factorial(n):
+    if n==0 or n==1:
+        return 1
+    else:
+        return n*factorial(n-1)
 
-rn=n1*d2+n2*d1
-rd=d1*d2
-
-print('{}/{}'.format(rn,rd))
+num=int(input('Enter a number:'))
+if num<0:
+    print('Factorial is not defined for negative number')
+else:
+    print('factorial=', factorial(num))
