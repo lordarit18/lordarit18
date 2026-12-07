@@ -1,32 +1,23 @@
 #Code here
-m1=int(input('Enter marks in Subject 1:'))
-m2=int(input('Enter marks in Subject 2:'))
-m3=int(input('Enter marks in Subject 3:'))
-m4=int(input('Enter marks in Subje t 4:'))
-m5=int(input('Enter marks in Subject 5:'))
-
-attendance=float(input('Enter attendance percentage:'))
-
-total=m1+m2+m3+m4+m5
-percentage=total/5
-
-if m1<40 and m2<40 and m3<40 and m4<40 and m5<40:
-    print('Result:Fail')
+units=int(input('Enter your electricity bills:'))
+if units<=100:
+    bill=units*5
+elif units<=200:
+    bill=100*5+(units-100)*7
+elif units<=300:
+    bill=100*5+100*7+(units-200)*10
 else:
-    if percentage>=90:
-        garde='A'
-    elif percentage>=75:
-        grade='B'
-    elif percentage>=60:
-        grade='C'
-    else:
-        grade='D'
+    bill=100*5+100*7+100*10+(units-300)*15
 
-    print('Result:Pass')
-    print('Percentage:', percentage)
-    print('Garde=', grade)
+if bill>3000:
+    surcharge=bill*0.05
+    bill=bill+surcharge
 
-    if percentage>=75 and attendance>=85:
-        print('Scholarship:Eligible')
-    else:
-        print('Scholarship NOT Eligible')
+    senior=input('Are you a senior citizen?')
+
+    if senior.lower()=='yes':
+        discount=bill*0.10
+        bill=bill-discount
+        print('Senior citizen discount applied.')
+
+print('Final Bill=', bill)
