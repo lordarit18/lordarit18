@@ -1,10 +1,10 @@
 #Code here
-#Dynamic printing
-a=int(input('Enter first Number:'))
-b=int(input('Enter second Number:'))
+principal=float(input('Enter principal amount:'))
+rate=float(input('Enter rate of interest:'))
+time=float(input('Enter time:'))
 
-a,b=b,a
+si=(principal*rate*time)/100
+amount=principal+si
 
-print('After Swaping')
-print('a=', a)
-print('b=', b)
+print('Simple Interest=', si)
+print('Amount=', amount)
