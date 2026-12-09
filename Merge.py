@@ -1,10 +1,12 @@
 #Code here
-principal=float(input('Enter principal amount:'))
-rate=float(input('Enter rate of interest:'))
-time=float(input('Enter time:'))
+def factorial(n):
+    if n==0 or n==1:
+        return 1
+    else:
+        return n*factorial(n-1)
 
-si=(principal*rate*time)/100
-amount=principal+si
-
-print('Simple Interest=', si)
-print('Amount=', amount)
+num=int(input('Enter a number:'))
+if num<0:
+    print('Factorial is not defined for negative number')
+else:
+    print('Factorioal=', factorial(num))
