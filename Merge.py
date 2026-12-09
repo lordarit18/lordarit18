@@ -1,12 +1,8 @@
 #Code here
-def factorial(n):
-    if n==0 or n==1:
-        return 1
-    else:
-        return n*factorial(n-1)
+a=float(input('Enter first Number:'))
+b=float(input('Enter second Number:'))
+c=float(input('Enter third Number:'))
 
-num=int(input('Enter a number:'))
-if num<0:
-    print('Factorial is not defined for negative number')
-else:
-    print('Factorioal=', factorial(num))
+average=float(a+b+c)/3
+
+print('Average=', average)
