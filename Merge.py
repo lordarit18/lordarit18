@@ -1,15 +1,18 @@
-sum=0
-counter=0
-while True:
-    num=int(input('Enter a number:'))
-    if num==0:
-        break
-    sum=sum+num
-    counter+=1
+num=int(input('Enter a number:'))
+start=2
+sum=' '
+for i in range(2,num+1):
+    if i<num-1:
+        print(start, end='+')
+    else:
+        print(start)
+sum=sum+start
+start=start*10+2
 print(sum)
-print(counter)
+print(start)
 
-        
+
+
 
 
     
